@@ -1,0 +1,701 @@
+[
+ {
+  "id": "carlito",
+  "label": "Carlito",
+  "family": "OMF 01",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "arimo",
+  "label": "Arimo",
+  "family": "OMF 02",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "tinos",
+  "label": "Tinos",
+  "family": "OMF 03",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "caladea",
+  "label": "Caladea",
+  "family": "OMF 04",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "gelasio",
+  "label": "Gelasio",
+  "family": "OMF 05",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "ebgaramond",
+  "label": "EB Garamond",
+  "family": "OMF 06",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "pretendard",
+  "label": "Pretendard",
+  "family": "OMF 07",
+  "script": "ko",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "notosanskr",
+  "label": "Noto Sans KR",
+  "family": "OMF 08",
+  "script": "ko",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "notoserifkr",
+  "label": "Noto Serif KR",
+  "family": "OMF 09",
+  "script": "ko",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "nanumgothic",
+  "label": "Nanum Gothic",
+  "family": "OMF 10",
+  "script": "ko",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "notosansjp",
+  "label": "Noto Sans JP",
+  "family": "OMF 11",
+  "script": "ja",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "notoserifjp",
+  "label": "Noto Serif JP",
+  "family": "OMF 12",
+  "script": "ja",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "bizudpgothic",
+  "label": "BIZ UDPGothic",
+  "family": "OMF 13",
+  "script": "ja",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "zenkakugothicnew",
+  "label": "Zen Kaku Gothic New",
+  "family": "OMF 14",
+  "script": "ja",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "worksans",
+  "label": "Work Sans",
+  "family": "OMF 15",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "spoqahansansneo",
+  "label": "Spoqa Han Sans Neo",
+  "family": "OMF 16",
+  "script": "ko",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "sourceserif4",
+  "label": "Source Serif 4",
+  "family": "OMF 17",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "sourcesans3",
+  "label": "Source Sans 3",
+  "family": "OMF 18",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "shipporimincho",
+  "label": "Shippori Mincho",
+  "family": "OMF 19",
+  "script": "ja",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "suit",
+  "label": "SUIT",
+  "family": "OMF 20",
+  "script": "ko",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "roboto",
+  "label": "Roboto",
+  "family": "OMF 21",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "raleway",
+  "label": "Raleway",
+  "family": "OMF 22",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "poppins",
+  "label": "Poppins",
+  "family": "OMF 23",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "playfairdisplay",
+  "label": "Playfair Display",
+  "family": "OMF 24",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "ptserif",
+  "label": "PT Serif",
+  "family": "OMF 25",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "opensans",
+  "label": "Open Sans",
+  "family": "OMF 26",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "nunitosans",
+  "label": "Nunito Sans",
+  "family": "OMF 27",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "notosans",
+  "label": "Noto Sans",
+  "family": "OMF 28",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "nanummyeongjo",
+  "label": "Nanum Myeongjo",
+  "family": "OMF 29",
+  "script": "ko",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "montserrat",
+  "label": "Montserrat",
+  "family": "OMF 30",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "merriweather",
+  "label": "Merriweather",
+  "family": "OMF 31",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "maruburi",
+  "label": "MaruBuri",
+  "family": "OMF 32",
+  "script": "ko",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "mplus1p",
+  "label": "M PLUS 1p",
+  "family": "OMF 33",
+  "script": "ja",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "lora",
+  "label": "Lora",
+  "family": "OMF 34",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "librebaskerville",
+  "label": "Libre Baskerville",
+  "family": "OMF 35",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "lato",
+  "label": "Lato",
+  "family": "OMF 36",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "inter",
+  "label": "Inter",
+  "family": "OMF 37",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "ibmplexsans",
+  "label": "IBM Plex Sans",
+  "family": "OMF 38",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "ibmplexsanskr",
+  "label": "IBM Plex Sans KR",
+  "family": "OMF 39",
+  "script": "ko",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "gowundodum",
+  "label": "Gowun Dodum",
+  "family": "OMF 40",
+  "script": "ko",
+  "weights": [
+   400
+  ]
+ },
+ {
+  "id": "gowunbatang",
+  "label": "Gowun Batang",
+  "family": "OMF 41",
+  "script": "ko",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "dmsans",
+  "label": "DM Sans",
+  "family": "OMF 42",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "crimsonpro",
+  "label": "Crimson Pro",
+  "family": "OMF 43",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "bizudpmincho",
+  "label": "BIZ UDPMincho",
+  "family": "OMF 44",
+  "script": "ja",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "gothica1",
+  "label": "Gothic A1",
+  "family": "OMF 45",
+  "script": "ko",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "hahmlet",
+  "label": "Hahmlet",
+  "family": "OMF 46",
+  "script": "ko",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "ibmplexsansjp",
+  "label": "IBM Plex Sans JP",
+  "family": "OMF 47",
+  "script": "ja",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "bizudgothic",
+  "label": "BIZ UDGothic",
+  "family": "OMF 48",
+  "script": "ja",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "zenoldmincho",
+  "label": "Zen Old Mincho",
+  "family": "OMF 49",
+  "script": "ja",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "zenmarugothic",
+  "label": "Zen Maru Gothic",
+  "family": "OMF 50",
+  "script": "ja",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "notoserif",
+  "label": "Noto Serif",
+  "family": "OMF 51",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "librefranklin",
+  "label": "Libre Franklin",
+  "family": "OMF 52",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "manrope",
+  "label": "Manrope",
+  "family": "OMF 53",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "figtree",
+  "label": "Figtree",
+  "family": "OMF 54",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "plusjakartasans",
+  "label": "Plus Jakarta Sans",
+  "family": "OMF 55",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "publicsans",
+  "label": "Public Sans",
+  "family": "OMF 56",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "firasans",
+  "label": "Fira Sans",
+  "family": "OMF 57",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "ptsans",
+  "label": "PT Sans",
+  "family": "OMF 58",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "karla",
+  "label": "Karla",
+  "family": "OMF 59",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "mulish",
+  "label": "Mulish",
+  "family": "OMF 60",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "cormorantgaramond",
+  "label": "Cormorant Garamond",
+  "family": "OMF 61",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "spectral",
+  "label": "Spectral",
+  "family": "OMF 62",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "literata",
+  "label": "Literata",
+  "family": "OMF 63",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "crimsontext",
+  "label": "Crimson Text",
+  "family": "OMF 64",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "bitter",
+  "label": "Bitter",
+  "family": "OMF 65",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "alegreya",
+  "label": "Alegreya",
+  "family": "OMF 66",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "cardo",
+  "label": "Cardo",
+  "family": "OMF 67",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "archivo",
+  "label": "Archivo",
+  "family": "OMF 68",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "barlow",
+  "label": "Barlow",
+  "family": "OMF 69",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "lexend",
+  "label": "Lexend",
+  "family": "OMF 70",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ }
+]
