@@ -697,5 +697,25 @@
    400,
    700
   ]
+ },
+ {
+  "id": "cousine",
+  "label": "Cousine",
+  "family": "OMF 71",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
+ },
+ {
+  "id": "jetbrainsmono",
+  "label": "JetBrains Mono",
+  "family": "OMF 72",
+  "script": "latin",
+  "weights": [
+   400,
+   700
+  ]
  }
 ]
